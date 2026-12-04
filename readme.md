@@ -1,4 +1,4 @@
-# Riverside University RAG Assistant
+# Education_RAG_Assistant
 
 An end-to-end Retrieval-Augmented Generation (RAG) application that answers questions based on trusted university policy documents, provides traceable citations, and enforces Role-Based Access Control (RBAC).
 
